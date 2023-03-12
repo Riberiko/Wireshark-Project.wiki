@@ -63,7 +63,7 @@ Give the screenshot of the captured packets in Wireshark.
 > **gaia.cs.umass.edu , kurose.cslash.net**
 
 >3. (4 pts) Are the two images downloaded serially or from the two websites in parallel. How could you say so?
-> **The two images are from two different websites, when we look at their requests we can tell that they are sent to two different servers.**
+> **The two images are downloaded serially. If you if we look at the times where the requests left our computer we can tell that the request were sent at different times. meaning that they are not downloaded in parallel**
     
 Give  the  screenshot  of  the  captured  packets  in  Wireshark,  but  do  not  close  the Wireshark because those captured packets will be used for next section.
 
